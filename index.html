@@ -60,18 +60,18 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 <p>🌇 Pôr do sol: <b>~18:10</b> · golden hour: 17:20–18:20</p>
 <h3 style="margin-top:.8rem">⏳ Próxima golden hour em:</h3>
 <div id="cd" style="color:var(--rosa);font-size:2.2rem;font-weight:bold"></div></div>
-<div class="card"><h2>📸 Dicas de foto de surf</h2><ul><li>Luz lateral dourada valoriza a parede da onda</li><li>Baixe o ISO, shutter 1/1000+ pra congelar o drop</li><li>Poste seu clique na <a href='https://acarolmourad-commits.github.io/asf-galeria/'>ASF Galeria</a></li></ul></div>
-<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Ganhe XP aqui e veja seu progresso no <a href="https://acarolmourad-commits.github.io/asf-ranking/">ASF Ranking</a>. App principal: <a href="https://acarolmourad-commits.github.io/asf-app/">ASF App</a>.</p></div>
+<div class="card"><h2>📸 Dicas de foto de surf</h2><ul><li>Luz lateral dourada valoriza a parede da onda</li><li>Baixe o ISO, shutter 1/1000+ pra congelar o drop</li><li>Poste seu clique na <a href='https://galeria.asf.surf/'>ASF Galeria</a></li></ul></div>
+<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Ganhe XP aqui e veja seu progresso no <a href="https://ranking.asf.surf/">ASF Ranking</a>. App principal: <a href="https://asf.surf/">ASF App</a>.</p></div>
 </main>
 <div class="xp">⭐ XP: <span id="xp">0</span></div>
-<footer>ASF — Associação de Surf Feminino · Feito com 🌊 e 💜 · <a href="https://acarolmourad-commits.github.io/">hub</a> · <a href="https://acarolmourad-commits.github.io/asf-app/">asf-app</a></footer>
+<footer>ASF — Associação de Surf Feminino · Feito com 🌊 e 💜 · <a href="https://asf.surf/">hub</a> · <a href="https://asf.surf/">asf-app</a></footer>
 <script>
 const XP=()=>parseInt(localStorage.getItem('asf_xp')||'0');
 function addXP(n){localStorage.setItem('asf_xp',XP()+n);document.getElementById('xp').textContent=XP();}
 document.getElementById('xp').textContent=XP();
 function tick(){const now=new Date();const g1=new Date(now);g1.setHours(5,45,0,0);const g2=new Date(now);g2.setHours(17,20,0,0);let t=g1>now?g1:g2>now?g2:(()=>{const n=new Date(now);n.setDate(n.getDate()+1);n.setHours(5,45,0,0);return n;})();let d=Math.floor((t-now)/1000);const h=Math.floor(d/3600),m=Math.floor(d%3600/60),s=d%60;document.getElementById('cd').textContent=`${h}h ${m}m ${s}s`;}tick();setInterval(tick,1000);addXP(2);
 </script>
-<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://acarolmourad-commits.github.io/asf-app/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://acarolmourad-commits.github.io/asf-app/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://acarolmourad-commits.github.io/asf-app/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
+<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://asf.surf/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://asf.surf/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://asf.surf/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
 <script src="https://acarolmourad-commits.github.io/asf-app/asf-network.js" defer></script>
 </body>
 </html>
